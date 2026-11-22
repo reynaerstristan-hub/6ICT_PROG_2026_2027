@@ -11,3 +11,18 @@ scores = [
     [ 7, 6, 5 ],                    # Life
     [ 6, 5, 6, 6 ]                  # Different
 ] 
+
+
+filmscores = {}
+
+for index,film in enumerate(films):
+   
+        sleutel = film
+        waarde = scores[index]
+
+        filmscores[sleutel] = waarde
+        
+
+for film,score in filmscores.items():
+        gem = sum(score) /len(score)
+        print(film ,':', round(gem,1))

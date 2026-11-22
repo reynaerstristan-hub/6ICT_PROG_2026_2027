@@ -5,3 +5,10 @@ info_acteurs = [
     {"name": "S.L. Jackson", "leeftijd": 73},
     {"name": "U. Thurman", "leeftijd": 53, "lengte": 158}
 ]
+
+for elementen in info_acteurs:
+    if 'lengte' in elementen:
+        print(elementen['name'], ":" , elementen['lengte'])
+
+    else:
+      print(elementen['name'], ":" , 'lengte niet gegeven')

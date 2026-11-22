@@ -11,3 +11,6 @@ inception_film = {
     'box_office': {'budget': 160000000, 'opbrengst': 829895144},
     'awards': {'Oscars': 0, 'Golden Globes': 4}
 }
+
+for elementen in inception_film['cast']:
+    print(elementen['acteur'] ,'speelt',elementen['rol'])
