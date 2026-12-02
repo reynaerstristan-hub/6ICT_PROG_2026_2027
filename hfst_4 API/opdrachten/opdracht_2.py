@@ -42,3 +42,5 @@ https://www.openbrewerydb.org/documentation
      Als je random een brouwerij opvraagt, zal je altijd slechts een resultaat bekomen.
 
 """
+search = input("geef een zoekterm op")
+url = f"https://api.openbrewerydb.org/v1/breweries/search?query={search}"

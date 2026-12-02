@@ -29,3 +29,28 @@ Print in dit geval enkel het eerste advies in de lijst.
 Maak voor dit script gebruik van de API: https://api.adviceslip.com/ .
 Alle informatie is op deze pagina terug te vinden. Je zal dus zelf moeten bepalen welk endpoint je gebruikt, en hoe deze werkt.
 """
+
+
+
+import requests, json
+
+
+query = input("geef een odnerwerp op: ")
+url = f"https://api.adviceslip.com/advice/search/{query}"
+
+response = requests.get(url)
+response_json = response.json()
+
+
+with open(r"6ICT_PROG_2026_2027\hfst_4 API\opdrachten\advice.json", "w") as file:
+    json.dump(response_json, file)
+
+if "total_results" not in response_json:
+    print("No advice slips found matching that search term.")
+else:
+    print(response_json["slips"][0]["advice"]) #1tje printen
+
+
+    # for advies in response_json["slips"]: #alles printen
+    #     print(advies["advice"])
+
